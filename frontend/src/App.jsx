@@ -1,4 +1,5 @@
 import { useState } from 'react';
+
 import Navbar from './components/Navbar/Navbar';
 import Hero from './components/Hero/Hero';
 import About from './components/About/About';
@@ -14,13 +15,17 @@ export default function App() {
   const [isResumeModalOpen, setIsResumeModalOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-[#0b0f17] text-slate-200 antialiased selection:bg-emerald-500/30 selection:text-emerald-300 font-sans">
+    <div className="min-h-screen bg-[#070a10] text-white">
+
       {/* Sticky Header Navigation */}
       <Navbar />
 
       {/* Main Content Sections */}
       <main id="main-content">
-        <Hero onOpenResume={() => setIsResumeModalOpen(true)} />
+        <Hero
+          onOpenResume={() => setIsResumeModalOpen(true)}
+        />
+
         <About />
         <Skills />
         <Projects />
@@ -32,11 +37,12 @@ export default function App() {
       {/* Footer */}
       <Footer />
 
-      {/* Resume Download/Preview Modal */}
+      {/* Resume Overview / Download Modal */}
       <ResumeModal
         isOpen={isResumeModalOpen}
         onClose={() => setIsResumeModalOpen(false)}
       />
+
     </div>
   );
 }
