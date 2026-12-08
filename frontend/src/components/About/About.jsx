@@ -13,7 +13,7 @@ export default function About() {
   return (
     <section id="about" className="py-20 relative bg-[#0d131f]/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-mono uppercase tracking-wider mb-3">
@@ -26,7 +26,7 @@ export default function About() {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-          
+
           {/* Main Bio Text Card */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -41,7 +41,7 @@ export default function About() {
                 <strong className="text-white">Master of Computer Applications (MCA)</strong> at Poornima University, Jaipur. My core focus centers on full-stack web development and engineering practical, responsive web applications.
               </p>
               <p className="text-slate-400 text-sm sm:text-base">
-                I enjoy translating product concepts into functional web software. Rather than focusing on theoretical exercises, I prioritize constructing complete, usable platforms like my current builds—<span className="text-emerald-400 font-medium">ResumeCraft</span> and <span className="text-emerald-400 font-medium">CampusHire</span>.
+                I enjoy translating product concepts into functional web software. I focus on building practical applications, from my ongoing e-commerce project, <span className="text-emerald-400 font-medium">ShopSphere</span>, to completed projects like <span className="text-emerald-400 font-medium">ResumeCraft</span> and <span className="text-emerald-400 font-medium">CarePlus</span>.
               </p>
             </div>
 
@@ -74,9 +74,9 @@ export default function About() {
               >
                 <div className="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 flex items-center justify-center">
                   {index === 0 ? <GraduationCap className="w-5 h-5" /> :
-                   index === 1 ? <BookOpen className="w-5 h-5" /> :
-                   index === 2 ? <Code2 className="w-5 h-5" /> :
-                   <Sparkles className="w-5 h-5" />}
+                    index === 1 ? <BookOpen className="w-5 h-5" /> :
+                      index === 2 ? <Code2 className="w-5 h-5" /> :
+                        <Sparkles className="w-5 h-5" />}
                 </div>
 
                 <div>

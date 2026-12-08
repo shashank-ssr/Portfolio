@@ -200,6 +200,7 @@ export default function ResumeModal({ isOpen, onClose }) {
             </div>
 
             {/* Projects */}
+            {/* Projects */}
             <div className="mt-6 space-y-3">
 
               <h3 className="text-sm font-bold text-white flex items-center gap-2 uppercase tracking-wider font-mono">
@@ -210,49 +211,49 @@ export default function ResumeModal({ isOpen, onClose }) {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
 
                 <div className="p-3 rounded-lg bg-[#0b0f17]/60 border border-white/5">
-                  <div className="font-bold text-white">
-                    AISI – All India Sports Info
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="font-bold text-white">ShopSphere</div>
+                    <span className="text-[10px] text-amber-400">In Progress</span>
                   </div>
-
                   <div className="text-xs text-slate-400 mt-1">
-                    Full-stack sports information platform
+                    AI-Powered E-commerce Platform
                   </div>
-
                   <div className="text-[11px] text-emerald-400 mt-2">
-                    MongoDB · Express.js · React.js · Node.js
+                    React · Node.js · Express.js · MongoDB · Redux Toolkit
                   </div>
                 </div>
 
                 <div className="p-3 rounded-lg bg-[#0b0f17]/60 border border-white/5">
-                  <div className="font-bold text-white">
-                    CampusHire
-                  </div>
-
+                  <div className="font-bold text-white">ResumeCraft</div>
                   <div className="text-xs text-slate-400 mt-1">
-                    Full-Stack Placement & Job Management Platform
+                    AI-Powered Resume Builder
                   </div>
+                  <div className="text-[11px] text-emerald-400 mt-2">
+                    React · Node.js · Express.js · MongoDB · Gemini API
+                  </div>
+                </div>
 
+                <div className="p-3 rounded-lg bg-[#0b0f17]/60 border border-white/5">
+                  <div className="font-bold text-white">CarePlus</div>
+                  <div className="text-xs text-slate-400 mt-1">
+                    Healthcare Management System
+                  </div>
+                  <div className="text-[11px] text-emerald-400 mt-2">
+                    React · Python · Flask · MongoDB · JWT
+                  </div>
+                </div>
+
+                <div className="p-3 rounded-lg bg-[#0b0f17]/60 border border-white/5">
+                  <div className="font-bold text-white">RakthSethu</div>
+                  <div className="text-xs text-slate-400 mt-1">
+                    Blood Bank Management System
+                  </div>
                   <div className="text-[11px] text-emerald-400 mt-2">
                     React · Node.js · Express.js · MongoDB
                   </div>
                 </div>
 
-                <div className="p-3 rounded-lg bg-[#0b0f17]/60 border border-white/5 sm:col-span-2">
-                  <div className="font-bold text-white">
-                    ResumeCraft
-                  </div>
-
-                  <div className="text-xs text-slate-400 mt-1">
-                    AI-Powered Resume Builder
-                  </div>
-
-                  <div className="text-[11px] text-emerald-400 mt-2">
-                    React · Node.js · Express.js · MongoDB · Google Gemini API
-                  </div>
-                </div>
-
               </div>
-
             </div>
 
             {/* Achievements */}

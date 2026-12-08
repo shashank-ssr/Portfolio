@@ -13,16 +13,17 @@ export const personalInfo = {
   linkedin: 'https://linkedin.com/in/shashanksingh15',
   resumeUrl: "#", // Replace with path to actual resume PDF when available
   workspaceStatus: {
-    status: "Building",
-    currentProject: "ResumeCraft",
+    status: "In Progress",
+    currentProject: "ShopSphere",
     focus: "Full-Stack Development",
     location: "India",
-    terminalCmd: "npm run build:future"
+    terminalCmd: "npm run dev"
   },
+
   quickStats: [
     { label: "BCA Graduate", detail: "DDICAS / VNSGU" },
     { label: "MCA Student", detail: "Poornima University" },
     { label: "Full-Stack Focus", detail: "React & MERN Stack" },
-    { label: "Current Projects", detail: "ResumeCraft & CampusHire" }
+    { label: "Portfolio Projects", detail: "4 Featured Projects" }
   ]
 };

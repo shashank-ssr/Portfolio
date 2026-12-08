@@ -14,7 +14,7 @@ export default function Hero({ onOpenResume }) {
   };
 
   const currentProjectUrl =
-    'https://github.com/shashank-ssr/AISI-All-India-Sports-Information.git';
+  'https://github.com/shashank-ssr/ShopSphere';
 
   return (
     <section
@@ -177,7 +177,7 @@ export default function Hero({ onOpenResume }) {
 
                   <div className="flex items-center justify-between gap-3">
                     <span className="text-slate-100 font-bold text-base">
-                      All India Sports Information
+                      ShopSphere
                     </span>
 
                     <a
@@ -185,7 +185,7 @@ export default function Hero({ onOpenResume }) {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="shrink-0 inline-flex items-center gap-1 text-[11px] font-medium text-emerald-400 hover:text-emerald-300 transition-colors"
-                      aria-label="Open AISI GitHub repository"
+                      aria-label="Open ShopSphere GitHub repository"
                     >
                       GitHub
                       <ExternalLink className="w-3 h-3" />
@@ -244,7 +244,7 @@ export default function Hero({ onOpenResume }) {
 
               {/* Project Footer */}
               <div className="pt-1 flex items-center justify-between text-[11px] font-mono text-slate-500">
-                <span>building: AISI</span>
+                <span>building: ShopSphere</span>
 
                 <span className="flex items-center gap-1.5 text-emerald-400">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
